@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">KinoVault</string>
+    <string name="nav_movies">Cine</string>
+    <string name="nav_live">En Vivo</string>
+    <string name="nav_downloads">Descargas</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="personal_use_badge">100% On-Device • Uso personal</string>
+    <string name="personal_use_title">Aviso de uso personal y privado</string>
+    <string name="personal_use_body">KinoVault ejecuta toda la lógica directamente en tu dispositivo sin servidores propios, sin cuentas y sin API keys. Los metadatos y listas IPTV provienen de fuentes públicas de terceros (Internet Archive, Cinemeta, IMDb Suggestions, iptv-org y Free-TV) sin garantía de disponibilidad ni afiliación. No aloja ni distribuye contenido protegido. Úsala únicamente para fines personales, dominio público o fuentes que tengas autorización para reproducir.</string>
+    <string name="search_movies_hint">Buscar películas o clásicos...</string>
+    <string name="search_channels_hint">Buscar canal, liga o país...</string>
+    <string name="empty_downloads_title">Tu bóveda offline está vacía</string>
+    <string name="empty_downloads_tip">Descarga películas de dominio público (.mp4) o flujos HLS (.m3u8) VOD para verlos sin conexión dentro de Scoped Storage.</string>
+    <string name="empty_sports_title">Carga una lista deportiva M3U8</string>
+    <string name="empty_sports_tip">Actualiza iptv-org Sports o añade tu propia URL M3U/M3U8 para validar y reproducir canales en vivo.</string>
+</resources>
